@@ -1,5 +1,7 @@
 # 善心之城 · Kindness City Website
 
+> 🌐 **Part of the [avescheong Unified Ecosystem Hub](https://avescheong.github.io/GitHub_Aves_Cheong/)** — explore the live interactive map, 3D Cosmos, and all connected projects.
+
 > **命好不如习惯好 — Good habits matter more than good fortune.**  
 > *Technology is only an enabler. Good habits create lasting success.*
 
